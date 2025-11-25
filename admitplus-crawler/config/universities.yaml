@@ -1,0 +1,15 @@
+stanford:
+  base_url: "https://www.stanford.edu/"
+  programs_index: "https://bulletin.stanford.edu/programs"
+
+berkeley:
+  base_url: "https://www.berkeley.edu/"
+  guide_index: "https://guide.berkeley.edu/"
+
+oxford:
+  base_url: "https://www.ox.ac.uk/"
+  ug_courses: "https://www.ox.ac.uk/admissions/undergraduate/courses"
+
+nus:
+  base_url: "https://www.nus.edu.sg/"
+  education_index: "https://www.nus.edu.sg/education"
